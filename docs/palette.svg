@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="276" viewBox="0 0 940 276">
+  <rect width="940" height="276" rx="12" fill="#FAFAF7" stroke="#E5DFD5"/>
+  <g font-family="sans-serif">
+    <!-- Row 1: Core UI surfaces & accents -->
+    <g>
+      <rect x="16" y="16" width="170" height="66" rx="8" fill="#9E5A3C" stroke="#E5DFD5"/>
+      <text x="16" y="103" fill="#2E2A26" font-size="14" font-weight="600">Terracotta · Accent</text>
+      <text x="16" y="123" fill="#7A7066" font-size="13">#9E5A3C</text>
+    </g>
+    <g>
+      <rect x="200" y="16" width="170" height="66" rx="8" fill="#B59B80" stroke="#E5DFD5"/>
+      <text x="200" y="103" fill="#2E2A26" font-size="14" font-weight="600">Beige Clay · Subtle</text>
+      <text x="200" y="123" fill="#7A7066" font-size="13">#B59B80</text>
+    </g>
+    <g>
+      <rect x="384" y="16" width="170" height="66" rx="8" fill="#546E7A" stroke="#E5DFD5"/>
+      <text x="384" y="103" fill="#2E2A26" font-size="14" font-weight="600">Smoky Glaze · Mark</text>
+      <text x="384" y="123" fill="#7A7066" font-size="13">#546E7A</text>
+    </g>
+    <g>
+      <rect x="568" y="16" width="170" height="66" rx="8" fill="#2E2A26" stroke="#E5DFD5"/>
+      <text x="568" y="103" fill="#2E2A26" font-size="14" font-weight="600">Charcoal · Text</text>
+      <text x="568" y="123" fill="#7A7066" font-size="13">#2E2A26</text>
+    </g>
+    <g>
+      <rect x="752" y="16" width="172" height="66" rx="8" fill="#7A7066" stroke="#E5DFD5"/>
+      <text x="752" y="103" fill="#2E2A26" font-size="14" font-weight="600">Warm Stone · Muted</text>
+      <text x="752" y="123" fill="#7A7066" font-size="13">#7A7066</text>
+    </g>
+    <!-- Row 2: Layered surfaces & glazed blue -->
+    <g>
+      <rect x="16" y="146" width="170" height="66" rx="8" fill="#FAFAF7" stroke="#D6CEC2"/>
+      <text x="16" y="233" fill="#2E2A26" font-size="14" font-weight="600">Porcelain · Bg</text>
+      <text x="16" y="253" fill="#7A7066" font-size="13">#FAFAF7</text>
+    </g>
+    <g>
+      <rect x="200" y="146" width="170" height="66" rx="8" fill="#F2EFE9" stroke="#D6CEC2"/>
+      <text x="200" y="233" fill="#2E2A26" font-size="14" font-weight="600">Cream · Surface 1</text>
+      <text x="200" y="253" fill="#7A7066" font-size="13">#F2EFE9</text>
+    </g>
+    <g>
+      <rect x="384" y="146" width="170" height="66" rx="8" fill="#E5DFD5" stroke="#D6CEC2"/>
+      <text x="384" y="233" fill="#2E2A26" font-size="14" font-weight="600">Light Clay · Surface 2</text>
+      <text x="384" y="253" fill="#7A7066" font-size="13">#E5DFD5</text>
+    </g>
+    <g>
+      <rect x="568" y="146" width="170" height="66" rx="8" fill="#E8DFD3" stroke="#D6CEC2"/>
+      <text x="568" y="233" fill="#2E2A26" font-size="14" font-weight="600">Warm Selection</text>
+      <text x="568" y="253" fill="#7A7066" font-size="13">#E8DFD3</text>
+    </g>
+    <g>
+      <rect x="752" y="146" width="172" height="66" rx="8" fill="#3B668C" stroke="#E5DFD5"/>
+      <text x="752" y="233" fill="#2E2A26" font-size="14" font-weight="600">Glazed Blue · ANSI</text>
+      <text x="752" y="253" fill="#7A7066" font-size="13">#3B668C</text>
+    </g>
+  </g>
+</svg>

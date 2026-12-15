@@ -1,0 +1,59 @@
+# Porcelain & Clay — warm porcelain, terracotta, glazed ceramic blue.
+mode = "light"
+
+accent = "#9E5A3C"
+cursor = "#9E5A3C"
+selection = "#E8DFD3"
+muted = "#7A7066"
+
+background = "#FAFAF7"
+dark_background = "#F2EFE9"
+darker_background = "#E5DFD5"
+lighter_background = "#E5DFD5"
+
+foreground = "#2E2A26"
+dark_foreground = "#7A7066"
+light_foreground = "#575049"
+bright_foreground = "#2E2A26"
+
+selection_foreground = "#2E2A26"
+selection_background = "#E8DFD3"
+
+# Subtle beige-clay inactive border; terracotta primary & smoky ceramic-blue icon details.
+hyprland_inactive_border = "#B59B80"
+icon_main = "#9E5A3C"
+icon_mark = "#546E7A"
+
+red = "#B84A39"
+green = "#4E7A5B"
+yellow = "#946728"
+blue = "#3B668C"
+magenta = "#8C5675"
+cyan = "#367373"
+orange = "#9E5A3C"
+brown = "#805519"
+
+bright_red = "#A13828"
+bright_green = "#3B6B49"
+bright_yellow = "#805519"
+bright_blue = "#2A547A"
+bright_magenta = "#7A3F61"
+bright_cyan = "#266161"
+
+# Full 16-color ANSI reference palette (0–15).
+color0 = "#2E2A26"
+color1 = "#B84A39"
+color2 = "#4E7A5B"
+color3 = "#946728"
+color4 = "#3B668C"
+color5 = "#8C5675"
+color6 = "#367373"
+color7 = "#575049"
+color8 = "#7A7066"
+color9 = "#A13828"
+color10 = "#3B6B49"
+color11 = "#805519"
+color12 = "#2A547A"
+color13 = "#7A3F61"
+color14 = "#266161"
+color15 = "#2E2A26"
